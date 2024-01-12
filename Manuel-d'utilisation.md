@@ -61,6 +61,7 @@ readme : Afficher le manuel dans la console
 
 4. Jeu de données : 
 Les données fournies sont présentes dans le dossier SujetA_data. Il contient des fichiers triés par ordre alphabétique listant les horaires d'occupations des différentes salles de l’établissement ainsi que les noms des matières associés aux créneaux occupés.
+
 Test Unitaires : 
     npm test
 
@@ -68,13 +69,21 @@ Test Unitaires :
 
 5. Test_semantic :
 "can create a new CRU"
+
 "should return an array with different room"
+
 Test_syntactic :
+
 "can read a 'ue' from a simulated input"
+
 "can read a 'place' from a simulated input"
+
 "can read a 'salle' from a simulated input"
+
 "can read a 'statut' from a simulated input"
+
 "can read a 'type' from a simulated input"
+
 "can read a 'sousgroupe' from a simulated input"
 
 
