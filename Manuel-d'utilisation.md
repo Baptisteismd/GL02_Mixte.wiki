@@ -6,7 +6,11 @@ Baptiste ISMEDON, Enguerrand LUCAT, Romain RUDENT
     $ node caporalCli.js <command> -h
     -f or --help :          afficher l'aide du programme
 3. Commandes : 
-    readme : Afficher le manuel dans la console
+   
+***
+ 
+***
+readme : Afficher le manuel dans la console
     $ node caporalCli.js readme
     getSalle : Afficher les salles d'une matière donnée
     paramètres : ue - nom d'UE (exemple : GL02)
