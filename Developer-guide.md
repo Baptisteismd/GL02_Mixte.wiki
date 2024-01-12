@@ -33,7 +33,46 @@ Pour le bloc .argument(), nous devons lister les arguments d'entrée de la comma
 Enfin, dans le bloc .action(), nous décrivons l'action effectuée par la commande.
 
 ***
-Explication des Fonctions compliquées de chaque Spec :
+Explication des fonctions principales dans chaque Specs :
+
+**_SPEC1 :_**
+
+Il y a une fonction principale qui s'appelle SPEC1, cette fonction effectue les étapes suivantes :
+
+1. Parcours des répertoires : Elle itère sur une liste de répertoires définie par tabAlph.
+
+2. Lecture des fichiers EDT : Pour chaque répertoire, elle lit le fichier EDT (edt.cru) correspondant en utilisant le module fs.
+
+3. Analyse des données EDT : Les données du fichier EDT sont analysées à l'aide du parseur CRUParser.
+
+4. Filtrage des créneaux : Les créneaux de cours associés à une UE spécifique (définie par ueCurrent) sont filtrés grâce à des boucles for dépendant de nombre de créneaux présents dans les fichiers lus. 
+
+5. Mise à jour du tableau des créneaux : Les créneaux filtrés sont ajoutés à la liste outputList.
+
+6. Traitement des créneaux : Chaque créneau occupé est traité, extrayant le nom de la matière et le numéro de la salle associée
+
+7. Affichage des créneaux et gestion des erreurs : Les informations stockées dans la liste outputList sont affichées à l'utilisateur. Si celle-ci est vide, un message alternatif s'affiche afin d'expliquer à l'utilisateur ses potentielles erreurs.
+
+**_SPEC2 :_**
+
+Il y a une fonction principale qui s'appelle SPEC2, cette fonction effectue les étapes suivantes :
+
+1. Contrôle des paramètres d'entrée : Les informations transmises par l'utilisateur sont analysées afin de vérifier leur cohérence. Si celles-ci sont correctes, le programme s'exécute normalement. Dans le cas où la saisie de l'utilisateur est incorrecte, il recevra un message d'erreur personnalisé en fonction de l'origine du problème.
+
+2. Parcours des répertoires : La fonction itère sur une liste de répertoires définie par tabAlph.
+
+3. Lecture des fichiers EDT : Pour chaque répertoire, elle lit le fichier EDT (edt.cru) correspondant en utilisant le module fs.
+
+4. Analyse des données EDT : Les données du fichier EDT sont analysées à l'aide du parseur CRUParser.
+
+5. Rassemblement des données : L'ensemble des données récupérées est rassemblé dans le tableau uniqueSalle en veillant à supprimer tout doublon. 
+
+6. Filtrage des créneaux : Les données correspondants aux arguments saisis par l'utilisateur (définis par args.jour args.heureDebut et args.heureFin) sont utilisées pour vérifier si des indices du tableau uniqueSalle remplissent les conditions demandées.
+
+7. Mise à jour du tableau des créneaux : Les données filtrées satisfaisants les conditions précédentes sont retenues. Les salles de cours associées aux créneaux lus sont ajoutées à un tableau appelé final.
+
+8. Affichage des salles libres : La fonction affiche ensuite la liste des salles libres entre les horaires indiqués par l'utilisateur ou, dans le cas échéant où aucune salle n'est disponible, un message indiquant qu'aucune salle n'a pu satisfaire les conditions indiquées par l'utilisateur.
+
 
 **_SPEC3 :_**
 
@@ -56,8 +95,7 @@ Il y a une fonction principale qui s'appelle SPEC3, cette fonction effectue les 
 
 **_SPEC4 :_**
 
-Il y a une fonction principale qui s'appelle SPEC3, cette fonction effectue les étapes suivantes :
-
+Il y a une fonction principale qui s'appelle SPEC4, cette fonction effectue les étapes suivantes : 
 
 1. Lecture des fichiers EDT : Pour chaque répertoire dans tabAlph, elle lit le fichier EDT (edt.cru) correspondant en utilisant le module fs.
 
