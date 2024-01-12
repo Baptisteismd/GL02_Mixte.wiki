@@ -2,15 +2,19 @@
 Baptiste ISMEDON, Enguerrand LUCAT, Romain RUDENT
 1. Installation :
     $ npm install -i
+
+***
+
 2. Utilisation :
     $ node caporalCli.js <command> -h
     -f or --help :          afficher l'aide du programme
+
+***
+
 3. Commandes : 
    
 ***
- 
-***
-readme : Afficher le manuel dans la console
+> readme : Afficher le manuel dans la console
     $ node caporalCli.js readme
     getSalle : Afficher les salles d'une matière donnée
     paramètres : ue - nom d'UE (exemple : GL02)
@@ -39,10 +43,16 @@ readme : Afficher le manuel dans la console
                 dateDebutEDT - Première balise pour l'affichage de l'emploi du temps
                 dateFinEDT -  Deuxième balise pour l'affichage de l'emploi du temps
     $ node caporalCli.js <ue> <type> <jourDebut> <horaireDebut> <jourFin> <horaireFin> <dateDebutEDT> <datefinEDT>
+
+***
+
 4. Jeu de données : 
 Les données fournies sont présentes dans le dossier SujetA_data. Il contient des fichiers triés par ordre alphabétique listant les horaires d'occupations des différentes salles de l’établissement ainsi que les noms des matières associés aux créneaux occupés.
 Test Unitaires : 
     npm test
+
+***
+
 5. Test_semantic :
 "can create a new CRU"
 "should return an array with different room"
