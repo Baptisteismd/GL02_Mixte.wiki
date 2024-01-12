@@ -36,7 +36,7 @@ Enfin, dans le bloc .action(), nous décrivons l'action effectuée par la comman
 Explication des Fonctions compliquées de chaque Spec :
 
 _SPEC3 :_
-Cette fonction effectue les étapes suivantes :
+Il y a une fonction principale qui s'appelle SPEC3, cette fonction effectue les étapes suivantes :
 
 1. Parcours des répertoires : Elle itère sur une liste de répertoires définie par tabAlph.
 
