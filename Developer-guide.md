@@ -110,8 +110,6 @@ Il y a une fonction principale qui s'appelle SPEC4, cette fonction effectue les 
 6. Condition de fin : Si la boucle parcourt tous les répertoires et filtre tous les créneaux, elle affiche la capacité maximale de la salle et met à jour fini à true pour sortir de la boucle while.
 
 
-Le code que vous avez partagé semble être une implémentation en JavaScript d'une fonction nommée `spec5` qui effectue des opérations liées à la gestion des emplois du temps. Voici une explication détaillée du code, en m'inspirant de la structure que vous avez fournie (SPEC3 et SPEC4) :
-
 **_SPEC5 :_**
 
 1. **Importation de bibliothèques :**
@@ -162,7 +160,7 @@ Le code que vous avez partagé semble être une implémentation en JavaScript d'
 5. **Fonctions `dayToNum`, `numToDay`, et `fullDayToNum` :**
    - Ces fonctions effectuent des conversions entre les jours de la semaine (sous forme de chaînes de caractères ou de nombres) et les indices numériques correspondants.
 
-Le code utilise des fonctionnalités asynchrones, des promesses, des boucles `for`, et des opérations de filtrage et de manipulation de données. La génération de graphiques est effectuée à l'aide de la bibliothèque `vega-lite`.
+ La génération de graphiques est effectuée à l'aide de la bibliothèque `vega-lite`.
 
 **_SPEC7 :_**
 
@@ -190,4 +188,4 @@ Le code utilise des fonctionnalités asynchrones, des promesses, des boucles `fo
 
    - Enfin, elle transforme l'objet `capacityMap` en une matrice unique et la renvoie.
 
-Le code utilise des promesses, des fonctions asynchrones, et des opérations de manipulation de données pour créer un classement du nombre de salles de classes par capacité maximale, en éliminant les doublons. La fonctionnalité de journalisation (`logger`) est également intégrée pour enregistrer des informations.
+ La fonctionnalité de journalisation (`logger`) est également intégrée pour enregistrer des informations.
