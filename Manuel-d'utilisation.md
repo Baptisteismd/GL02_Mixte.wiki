@@ -1,5 +1,5 @@
 **GL02 - Manuel d’utilisation**
-Baptiste ISMEDON, Enguerrand LUCAT, Romain RUDENT
+`Baptiste ISMEDON, Enguerrand LUCAT, Romain RUDENT`
 1. Installation :
     $ npm install -i
 
