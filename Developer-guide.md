@@ -1,8 +1,4 @@
- 
-
-**Developer guide**
-
-***
+ ***
 
 Description SPECs :  
 
