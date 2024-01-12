@@ -53,7 +53,6 @@ Il y a une fonction principale qui s'appelle SPEC3, cette fonction effectue les 
 
 7. Affichage des créneaux libres : Elle affiche ensuite la liste des créneaux libres pour la salle spécifique en se basant sur la semaine et les heures de 8h à 19h.
 
-La fonction utilise des promesses (Promise.all) pour s'assurer que toutes les lectures de fichiers se font en parallèle, améliorant ainsi les performances. Elle utilise les modules fs pour la manipulation des fichiers et CRUParser pour l'analyse des données EDT.
 
 **_SPEC4 :_**
 
