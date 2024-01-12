@@ -32,5 +32,24 @@ Pour le bloc .argument(), nous devons lister les arguments d'entrée de la comma
 
 Enfin, dans le bloc .action(), nous décrivons l'action effectuée par la commande.
 
+***
+Explication des Fonctions compliquées de chaque Spec :
 
-   
+_SPEC3 :_
+Cette fonction effectue les étapes suivantes :
+
+1. Parcours des répertoires : Elle itère sur une liste de répertoires définie par tabAlph.
+
+2. Lecture des fichiers EDT : Pour chaque répertoire, elle lit le fichier EDT (edt.cru) correspondant en utilisant le module fs.
+
+3. Analyse des données EDT : Les données du fichier EDT sont analysées à l'aide du parseur CRUParser.
+
+4. Filtrage des créneaux occupés : Les créneaux occupés pour une salle spécifique (définie par IDsalle) sont filtrés en fonction d'une condition définie dans la fonction fonctionDePassage.
+
+5. Mise à jour du tableau des créneaux occupés : Les créneaux filtrés sont ajoutés au tableau occupe.
+
+6. Traitement des créneaux occupés : Chaque créneau occupé est traité, extrayant le jour, l'heure de début et l'heure de fin.
+
+7. Affichage des créneaux libres : Elle affiche ensuite la liste des créneaux libres pour la salle spécifique en se basant sur la semaine et les heures de 8h à 19h.
+
+La fonction utilise des promesses (Promise.all) pour s'assurer que toutes les lectures de fichiers se font en parallèle, améliorant ainsi les performances. Elle utilise les modules fs pour la manipulation des fichiers et CRUParser pour l'analyse des données EDT.
