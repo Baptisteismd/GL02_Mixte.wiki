@@ -14,7 +14,7 @@ Baptiste ISMEDON, Enguerrand LUCAT, Romain RUDENT
 3. Commandes : 
    
 ***
-> readme : Afficher le manuel dans la console
+readme : Afficher le manuel dans la console
     $ node caporalCli.js readme
 ***
 
