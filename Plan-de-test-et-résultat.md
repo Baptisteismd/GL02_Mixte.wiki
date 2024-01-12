@@ -1,8 +1,9 @@
 
 ***
 
-Plan de tests et résultats - GL02
+
 Plan de tests :
+
 Afin de définir les éléments de programmes à débugger en priorité, nous avons priorisé les problèmes en les répartissant en 3 catégories : 
 Tout d’abord, nous avons cherché à résoudre les problèmes majeurs présents dans les différents programmes. Ceux-ci sont en réalité des bouts de codes rendant non fonctionnelle une SPEC liée à la demande du client. Ces erreurs rendant le logiciel non conforme aux exigences du client, nous avons décidé de prioriser le débogage de celles-ci.
 
