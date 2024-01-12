@@ -16,32 +16,45 @@ Baptiste ISMEDON, Enguerrand LUCAT, Romain RUDENT
 ***
 > readme : Afficher le manuel dans la console
     $ node caporalCli.js readme
+***
+
     getSalle : Afficher les salles d'une matière donnée
     paramètres : ue - nom d'UE (exemple : GL02)
+
     $ node caporalCli.js getSalle <ue>
+***
+
     getSallesLibres : Afficher les salles libres sur un créneau donné
     paramètres: heureDébut - début du créneau souhaité (exemple : 9:00)
                 heureFin - fin du créneau souhaité (exemple : 18:00)
                 jour - jour (exemple : L)
     $ node caporalCli.js getSallesLibres <heureDébut> <heureFin> <jour>
+***
+
     getCreneauDispo : Déterminer les créneaux disponible d'une salle donnée
     paramètres: salle - L'ID de la salle en question
     $ node caporalCli.js getCreneauDispo <salle>
+***
+
     getCapaciteMax : Détermine la capacité maximale d'une salle donnée
     paramètres: salle - Le nom de la salle à déterminer la camacité maximale
     $ node caporalCli.js getCapaciteMax <salle>
+***
+
     getNbSalleCapacite : Détermine le nombre de salles par capacité d'accueil maximale
     paramètres: néant 
     $ node caporalCli.js getNbSalleCapacite
+***
+
     exportEDT: Export d'un type de cours de l'utilisateur entre 2 dates données
-    paramètres: ue - Liste des UE inscrit : ['UE1','UE2','UE3']
-                type - Catégorie du cours à exporter : C / D / T
-                jourDebut - Première balise pour la recherche des jours de la semaine
-                horaireDebut - Première balise pour la recherche des heures
-                jourFin - Deuxième balise pour la recherche des jours de la semaine
-                horaireFin - Deuxième balise pour la recherche des heures
-                dateDebutEDT - Première balise pour l'affichage de l'emploi du temps
-                dateFinEDT -  Deuxième balise pour l'affichage de l'emploi du temps
+    paramètres:1.  ue - Liste des UE inscrit : ['UE1','UE2','UE3']
+               2. type - Catégorie du cours à exporter : C / D / T
+               3. jourDebut - Première balise pour la recherche des jours de la semaine
+               4. horaireDebut - Première balise pour la recherche des heures
+               5. jourFin - Deuxième balise pour la recherche des jours de la semaine
+               6. horaireFin - Deuxième balise pour la recherche des heures
+               7. dateDebutEDT - Première balise pour l'affichage de l'emploi du temps
+               8. dateFinEDT -  Deuxième balise pour l'affichage de l'emploi du temps
     $ node caporalCli.js <ue> <type> <jourDebut> <horaireDebut> <jourFin> <horaireFin> <dateDebutEDT> <datefinEDT>
 
 ***
