@@ -108,3 +108,86 @@ Il y a une fonction principale qui s'appelle SPEC4, cette fonction effectue les 
 5. Mise à jour de placeMax : La variable placeMax est mise à jour si une capacité supérieure est trouvée.
 
 6. Condition de fin : Si la boucle parcourt tous les répertoires et filtre tous les créneaux, elle affiche la capacité maximale de la salle et met à jour fini à true pour sortir de la boucle while.
+
+
+Le code que vous avez partagé semble être une implémentation en JavaScript d'une fonction nommée `spec5` qui effectue des opérations liées à la gestion des emplois du temps. Voici une explication détaillée du code, en m'inspirant de la structure que vous avez fournie (SPEC3 et SPEC4) :
+
+**_SPEC5 :_**
+
+1. **Importation de bibliothèques :**
+   - Le code commence par importer différentes bibliothèques nécessaires, telles que `fs` pour la gestion des fichiers, `ical.js` pour la manipulation d'objets ICAL, et d'autres modules personnalisés.
+
+2. **Variables globales :**
+   - Des variables globales sont déclarées pour stocker des informations nécessaires tout au long du processus, telles que les répertoires (`tabAlph`), un compteur externe (`counterExterne`), et des listes pour stocker les cours affectés et exportés.
+
+3. **Création d'un objet calendrier ICAL :**
+   - Un objet de calendrier ICAL est créé à l'aide de la bibliothèque `ical-generator`.
+
+4. **Fonction asynchrone pour lire un fichier :**
+   - Une fonction asynchrone `readFileAsync` est définie pour lire un fichier de manière asynchrone en utilisant le module `fs`.
+
+5. **Fonction pour créer un événement ICAL :**
+   - La fonction `createEvent` prend une liste de cours affectés et génère des événements ICAL correspondants. Ces événements sont ensuite ajoutés au calendrier ICAL et sauvegardés dans un fichier `.ics`.
+
+6. **Fonction principale `spec5` :**
+   - La fonction `spec5` est définie avec des paramètres d'entrée interactifs (utilisation du module `prompt-sync`).
+   - Elle effectue des opérations complexes pour filtrer et formater les cours en fonction des critères spécifiés.
+   - Les fichiers EDT de chaque répertoire sont lus, analysés et filtrés en fonction des critères fournis.
+   - Les cours filtrés sont ensuite formatés et ajoutés à la liste `listCoursAffectes`.
+   - Les cours formatés sont ensuite convertis en événements ICAL et ajoutés à la liste `listeCoursExport`.
+   - Enfin, la fonction `createEvent` est appelée pour générer le fichier ICAL à partir de la liste des cours exportés.
+
+**_SPEC6 :_**
+
+1. **Importation de bibliothèques :**
+   - Le code commence par importer différentes bibliothèques nécessaires, telles que `fs` pour la gestion des fichiers, `CRUParser` pour le parsing des fichiers CRU, et d'autres modules comme `vega` et `vega-lite` pour la génération de graphiques.
+
+2. **Variables globales :**
+   - Une liste `tabAlph` est définie pour stocker des codes de répertoires.
+   
+3. **Fonction principale `spec6` :**
+   - La fonction prend trois paramètres en entrée : `file` (le chemin du fichier où sauvegarder le graphique), `args` (le jour de la semaine sous forme de chaîne de caractères), et `logger` (un objet pour la gestion des journaux).
+
+   - La fonction utilise des promesses pour lire de manière asynchrone les fichiers EDT de chaque répertoire spécifié dans `tabAlph`.
+   
+   - Elle filtre les cours en fonction du jour de la semaine fourni en utilisant le parsing de fichiers CRU.
+
+   - Les données filtrées sont utilisées pour calculer les heures quotidiennes d'occupation des salles et créer une représentation graphique des taux d'occupation des salles.
+
+   - Les résultats sont ensuite affichés dans la console et sauvegardés dans un fichier, le tout basé sur la bibliothèque de visualisation `vega-lite`.
+
+4. **Fonction `cruDuration` :**
+   - Une fonction `cruDuration` est définie pour calculer la durée d'un cours en heures, en fonction des heures de début et de fin fournies sous forme de chaînes de caractères.
+
+5. **Fonctions `dayToNum`, `numToDay`, et `fullDayToNum` :**
+   - Ces fonctions effectuent des conversions entre les jours de la semaine (sous forme de chaînes de caractères ou de nombres) et les indices numériques correspondants.
+
+Le code utilise des fonctionnalités asynchrones, des promesses, des boucles `for`, et des opérations de filtrage et de manipulation de données. La génération de graphiques est effectuée à l'aide de la bibliothèque `vega-lite`.
+
+**_SPEC7 :_**
+
+1. **Importation de bibliothèques :**
+   - Le code commence par importer différentes bibliothèques nécessaires, telles que `fs` pour la gestion des fichiers et `CRUParser` pour le parsing des fichiers CRU.
+
+2. **Variables globales :**
+   - Une liste `tabAlph` est définie pour stocker des codes de répertoires.
+
+3. **Fonction principale `spec7` :**
+   - La fonction prend un seul paramètre en entrée, `logger`, un objet pour la gestion des journaux.
+
+   - La fonction crée un tableau de promesses, chaque promesse correspondant à la lecture et à l'analyse d'un fichier CRU.
+
+   - Une fonction interne `readAndParseFile` est définie pour lire et analyser un fichier, renvoyant une promesse résolue avec les informations pertinentes extraites du fichier CRU.
+
+   - La fonction principale utilise `Promise.all` pour attendre que toutes les promesses soient résolues. Elle aplati ensuite le tableau de résultats et utilise une fonction `removeDuplicates` pour éliminer les doublons en ne conservant que les salles avec la capacité maximale.
+
+   - Elle compte ensuite le nombre de salles pour chaque capacité et affiche le résultat dans la console.
+
+4. **Fonction `removeDuplicates` :**
+   - La fonction prend une matrice en entrée et crée un objet `capacityMap` pour suivre la capacité maximale pour chaque salle.
+
+   - Elle parcourt la matrice d'entrée et conserve uniquement la salle avec la capacité maximale dans l'objet `capacityMap`.
+
+   - Enfin, elle transforme l'objet `capacityMap` en une matrice unique et la renvoie.
+
+Le code utilise des promesses, des fonctions asynchrones, et des opérations de manipulation de données pour créer un classement du nombre de salles de classes par capacité maximale, en éliminant les doublons. La fonctionnalité de journalisation (`logger`) est également intégrée pour enregistrer des informations.
