@@ -35,7 +35,8 @@ Enfin, dans le bloc .action(), nous décrivons l'action effectuée par la comman
 ***
 Explication des Fonctions compliquées de chaque Spec :
 
-_SPEC3 :_
+**_SPEC3 :_**
+
 Il y a une fonction principale qui s'appelle SPEC3, cette fonction effectue les étapes suivantes :
 
 1. Parcours des répertoires : Elle itère sur une liste de répertoires définie par tabAlph.
@@ -53,3 +54,20 @@ Il y a une fonction principale qui s'appelle SPEC3, cette fonction effectue les 
 7. Affichage des créneaux libres : Elle affiche ensuite la liste des créneaux libres pour la salle spécifique en se basant sur la semaine et les heures de 8h à 19h.
 
 La fonction utilise des promesses (Promise.all) pour s'assurer que toutes les lectures de fichiers se font en parallèle, améliorant ainsi les performances. Elle utilise les modules fs pour la manipulation des fichiers et CRUParser pour l'analyse des données EDT.
+
+**_SPEC4 :_**
+
+Il y a une fonction principale qui s'appelle SPEC3, cette fonction effectue les étapes suivantes :
+
+
+1. Lecture des fichiers EDT : Pour chaque répertoire dans tabAlph, elle lit le fichier EDT (edt.cru) correspondant en utilisant le module fs.
+
+2. Analyse des données EDT : Les données du fichier EDT sont analysées à l'aide du parseur CRUParser.
+
+3. Filtrage des créneaux occupés : Les créneaux occupés pour une salle spécifique (définie par args) sont filtrés, et la variable CRUFiltres est obtenue.
+
+4. Comparaison de la capacité maximale : La fonction compare l'attribut 'place' de chaque objet dans CRUFiltres et affiche la capacité maximale de la salle.
+
+5. Mise à jour de placeMax : La variable placeMax est mise à jour si une capacité supérieure est trouvée.
+
+6. Condition de fin : Si la boucle parcourt tous les répertoires et filtre tous les créneaux, elle affiche la capacité maximale de la salle et met à jour fini à true pour sortir de la boucle while.
